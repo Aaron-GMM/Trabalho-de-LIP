@@ -1,0 +1,15 @@
+services:
+  biblioteca:
+    build: .
+    image: biblioteca-comunitaria
+    container_name: biblioteca-comunitaria
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      - TZ=America/Fortaleza
+    volumes:
+      - biblioteca_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  biblioteca_data:

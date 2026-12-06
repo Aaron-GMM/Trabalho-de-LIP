@@ -1,0 +1,14 @@
+.git
+.gitignore
+.idea
+out
+data
+docs
+scripts
+*.class
+*.db
+*.sqlite
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
