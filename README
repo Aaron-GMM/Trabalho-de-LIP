@@ -11,11 +11,11 @@
 
 | Integrante | Matrícula | Responsabilidade |
 | --- | --- | --- |
-| Aaron Gibran | *(preencher matrícula)* | Programação Lógica — Prolog (Q1 a Q3) |
-| Sabrina Rabelo | *(preencher matrícula)* | Programação Funcional — Go (Q1 a Q5) |
-| Daniel Jaco | *(preencher matrícula)* | Programação Orientada a Objetos — Sistema de Biblioteca Comunitária |
-| Arthur Lelis | *(preencher matrícula)* | Programação Orientada a Objetos — Sistema de Biblioteca Comunitária |
-| Luis Henrique | *(preencher matrícula)* | Programação Orientada a Objetos — Sistema de Biblioteca Comunitária |
+| Aaron Gibran | *(568518)* | Programação Lógica — Prolog (Q1 a Q3) |
+| Sabrina Rabelo | *(565129)* | Programação Funcional — Go (Q1 a Q5) |
+| Daniel Jaco | *(566734)* | Programação Orientada a Objetos — Sistema de Biblioteca Comunitária |
+| Arthur Lelis | *(567404)* | Programação Orientada a Objetos — Sistema de Biblioteca Comunitária |
+| Luis Henrique | *(568303)* | Programação Orientada a Objetos — Sistema de Biblioteca Comunitária |
 
 ---
 
@@ -144,20 +144,14 @@ go run Q1.go
 
 ### Como executar o trabalho de OO (Docker)
 
-> *(Preencher esta seção ao concluir o projeto de OO com a porta/URL de acesso, credenciais iniciais de login e eventuais variáveis de ambiente.)*
-
 ```bash
 cd "Programação OO"
 docker compose up --build
 ```
 
----
+- **URL de acesso:** http://localhost:8080 (para outra porta: `PORT=8081 docker compose up --build`)
+- **Credenciais iniciais:** login `admin`, senha `admin123` (também é possível criar novas contas na tela de login; na primeira execução o banco SQLite é populado com dados de exemplo)
+- **Encerrar / reiniciar dados:** `docker compose down` (ou `docker compose down -v` para limpar o banco)
 
-## Checklist de Entrega
+Mais detalhes (incluindo execução local sem Docker com JDK 17+) em `Programação OO/README.md`.
 
-- [ ] Preencher as matrículas de todos os integrantes neste arquivo.
-- [ ] Completar a seção **Como executar o trabalho de OO** (URL/porta e credenciais de login).
-- [ ] Validar `Q1.pl`, `Q2.pl` e `Q3.pl` no SWI-Prolog (nomes e aridades exatos).
-- [ ] Validar `Q1.go` a `Q5.go` usando os casos de referência em `Programação Funcional/casos_de_teste_funcional/`.
-- [ ] Testar o sistema de OO via `docker compose up --build` cobrindo todos os requisitos mínimos.
-- [ ] Compactar tudo em um arquivo `.zip` e enviar para `ismailybf@ufc.br` até **06/12/2026**.
